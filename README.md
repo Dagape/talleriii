@@ -28,7 +28,21 @@ Propone tu práctica.
 ## Mecanizado
 
 ## Diseño 3D
+
 ### Impresión 3D
+Esta sección dedica a las actividades relacionadas con el diseño e impresión en 3d 
+<details>
+	
+| NO | Nombre | Descripción |
+| :--- | :--- | :--- |
+| 1 | Nombre personal Impreso | Usando FreeCad,Prusa o similar, tambien puede ser blender |
+| 2 | xxxxxxxxxxxxxxxxx| xxxxxxxxxxxxxxxxxxxxxxxxxx  |
+
+	
+</details>
+La siguiente liga muestra tareas  para realizar.
+
+
 #### Ejemplos 
 
 
