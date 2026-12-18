@@ -11,7 +11,8 @@ En esta sección enlistamos las propuestas de las prácticas a realizar
 
 | NO | Nombre | Descripción |
 | :--- | :---: | ---: |
-| 1 | Seguridad en el área de trabajo | Uso del multimetro para medir corriente en CA, Pinzas, Ley de ohm, |
+| 1 | Seguridad en el área de trabajo | Uso del multimetro para medir corriente en CA, Pinzas, Ley de ohm |
+| 2 | Medicones de mis primeros componente| Conceptos de inductancia, Resistencia, Voltaje, CA, CD, |
 
 
 	Aqui una imagen
