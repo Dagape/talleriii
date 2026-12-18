@@ -10,7 +10,7 @@ En esta sección enlistamos las propuestas de las prácticas a realizar
 4. Reulador de voltaje
 
 | NO | Nombre | Descripción |
-| :--- | :---: | ---: |
+| :--- | :---: | :--- |
 | 1 | Seguridad en el área de trabajo | Uso del multímetro para medir corriente en CA, Pinzas, Ley de ohm |
 | 2 | Mediciones de mis primeros componentes| Conceptos de inductancia, Resistencia, Voltaje, CA, CD, desarrollo de primer circuito |
 
