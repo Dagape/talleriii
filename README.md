@@ -9,6 +9,11 @@ En esta sección enlistamos las propuestas de las prácticas a realizar
 3. Red sencilla LM555
 4. Reulador de voltaje
 
+| Izquierda | Centro | Derecha |
+| :--- | :---: | ---: |
+| Texto | Texto | 100 |
+
+
 	Aqui una imagen
 
 Propone tu práctica. 
