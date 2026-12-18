@@ -11,7 +11,7 @@ En esta sección enlistamos las propuestas de las prácticas a realizar
 
 | Izquierda | Centro | Derecha |
 | :--- | :---: | ---: |
-| Texto | Texto | 100 |
+| Texto | Seguridad en el área de trabajo | 100 |
 
 
 	Aqui una imagen
