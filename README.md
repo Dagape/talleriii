@@ -4,15 +4,12 @@
 
 ### Prácticas de Electrónica
 En esta sección enlistamos las propuestas de las prácticas a realizar
-1. Seguridad en el área de trabajo y herramientas
-2. Uso del multimetro
-3. Red sencilla LM555
-4. Reulador de voltaje
 
 | NO | Nombre | Descripción |
-| :--- | :---: | :--- |
-| 1 | Seguridad en el área de trabajo | Uso del multímetro para medir corriente en CA, Pinzas, Ley de ohm |
-| 2 | Mediciones de mis primeros componentes| Conceptos de inductancia, Resistencia, Voltaje, CA, CD, desarrollo de primer circuito |
+| :--- | :--- | :--- |
+| 1 | Seguridad en el área de trabajo | Uso del multímetro para medir corriente en CA, Ley de ohm, Identificación de funciones y características del instrumentos|
+| 2 | Mediciones de mis primeros componentes| Conceptos de inductancia, Resistencia, Voltaje, CA, CD, desarrollo de primer circuito,  |
+| 3 | Regulador de voltaje | Introducción al Diodo, LED, algunos usos y aplicaciones | 
 
 
 	Aqui una imagen
