@@ -3,11 +3,15 @@
 ## Electrónica
 
 ### Prácticas de Electrónica
-Aqui el texto que se requiere para una breve descripción  de lo que se pretende con las prácticas de electrónica destructiva
+En esta sección enlistamos las propuestas de las prácticas a realizar
+1. Seguridad en el área de trabajo y herramientas
+2. Uso del multimetro
+3. Red sencilla LM555
+4. Reulador de voltaje
 
 	Aqui una imagen
 
-Aqui mas text
+Propone tu práctica. 
   
 ### Algunos circuitos Útiles
 	Aqui una tabla 
