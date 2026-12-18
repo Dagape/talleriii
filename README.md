@@ -15,6 +15,10 @@ Propone tu práctica.
   
 ### Algunos circuitos Útiles
 	Aqui una tabla 
+	| Encabezado 1 | Encabezado 2 |
+| ------------ | ------------ |
+| Celda 1      | Celda 2      |
+| Celda 3      | Celda 4      |
  
 ## Software
 
